@@ -1,0 +1,11 @@
+{
+    "total_products_sold": 30,
+    "most_popular_product": "Bread Loaf",
+    "revenue_per_customer": {
+        "1": 23.0,
+        "2": 6.5,
+        "3": 17.5,
+        "4": 5.6,
+        "5": 3.6
+    }
+}
